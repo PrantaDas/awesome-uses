@@ -22007,6 +22007,31 @@ module.exports = [
       'Figma',
     ],
   },
+  {
+      name: 'Pranta Das',
+      description:
+        'Backend Developer & Team Lead from Dhaka, Bangladesh. Node.js, TypeScript, distributed systems. Currently learning Go.',
+      url: 'https://prantadas.dev/uses',
+      emoji: '👨🏽‍💻',
+      country: '🇧🇩',
+      computer: 'apple',
+      phone: 'android',
+      twitter: '@PrantaD62436311',
+      tags: [
+        'Node.js',
+        'TypeScript',
+        'NestJS',
+        'PostgreSQL',
+        'MongoDB',
+        'Redis',
+        'Docker',
+        'Go',
+        'Backend',
+        'Distributed Systems',
+        'REST API',
+        'Team Lead',
+      ],
+    },
   // 🚨 OH Hey! DO NOT ADD YOURSELF TO THE END OF THE ARRAY 🚨
   // 🚨 Add yourself somewhere random. This makes merging you much easier and avoids conflicts. 🚨
   // Thx, luv ya - wes
